@@ -3,11 +3,11 @@
 This tiny library exists to house shared message / model classes for cross-service
 communication.
 
-Currently it enables us, without hacks, to use Symfony Messenger to publish Donation
-messages from [MatchBot](https://github.com/thebiggive/matchbot) and then consume
-them with [ClaimBot](https://github.com/thebiggive/matchbot).
+It enables us, without hacks, to use Symfony Messenger to pass various messages between [MatchBot](https://github.com/thebiggive/matchbot),  [ClaimBot](https://github.com/thebiggive/matchbot) and [Identity](https://github.com/thebiggive/identity).
 
 ## Changelog
+
+Not including upstream library only changes.
 
 ### v4.0.0
 
